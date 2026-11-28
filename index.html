@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedals Ko!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="home.html"><span class="brand-mark">P </span>Pedals <span>ko!</span></a>
+        <label class="menu-button" for="nav-toggle"><span></span><span></span><span></span></label>
+        <nav id="mainnav">
+            <a class="nav-button" href="index.html">Home</a>
+            <a class="nav-button" href="about.html">About</a>
+            <a class="nav-button" href="products.html">Products</a>
+            <a class="nav-button" href="#contact">Get in touch</a> 
+        </nav>
+    </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">YOUR RIDE. YOUR ROUTE. YOUR PEDALS.</p>
+        <h1>Make every ride<br><span>count.</span></h1>
+        <p class="hero-copy">Bikes, parts, rentals and expert bicycle care — made convenient, dependable and budget-friendly.</p>
+        <div class="hero-actions">
+          <a class="button button-orange" href="#products">Explore our shop</a>
+          <a class="text-link light-link" href="#services">Discover our services <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-note"><span class="note-line"></span> Built for the love of riding</div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-items">
+        <span>QUALITY YOU CAN TRUST</span><span>●</span><span>DEPENDABLE PARTS</span><span>●</span><span>CARE THAT COMES TO YOU</span>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE SHOP</p><h2>Find your next <span>ride.</span></h2></div>
+          <p>Practical choices for every kind of cyclist. Explore our range and find what fits your ride.</p>
+        </div>
+        <div class="bicycle-grid">
+          <article class="product-card">
+            <img src="Images\IMG_20261127_012356.jpg" alt="Modern bicycle">
+            <div class="card-body"><span class="card-kicker">Mountain Bike</span><h3>Built for Adventure</h3><p>Quality bicycles assembled and ready for your next adventure.</p></div>
+          </article>
+          <article class="product-card">
+            <img src="Images\image_6eac560b.jpg" alt="Bicycle components and accessories" onerror="this.src='https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=900&q=85'">
+            <div class="card-body"><span class="card-kicker">Road Bike</span><h3>Ride with Speed</h3><p>Conquer challenging trails and rough terrain with a durable mountain bike designed for adventure and control.</p></div>
+          </article>
+          <article class="product-card">
+            <img src="Images\ChatGPT Image Jun 26, 2026, 11_54_34 AM.jpg" alt="Cyclist riding a bicycle">
+            <div class="card-body"><span class="card-kicker">Fixed-gear Bike</span><h3>Keep It Simple</h3><p>Experience a stylish and lightweight ride with a fixed-gear bike designed for simplicity and urban cycling.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow light">LET'S GET YOU ROLLING</p><h2>Have a ride<br>in mind?</h2><p>Ask us about bicycles, parts, rentals or a service appointment. We'd love to help you find the right solution.</p></div>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks for your message! This demo form is not connected yet. Please add your shop email or booking system to receive inquiries.');">
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="interest">What can we help you with?</label>
+          <select id="interest" name="interest"><option>Buying a bicycle</option><option>Bicycle parts</option><option>Repair / maintenance</option><option>Rental</option><option>Other inquiry</option></select>
+          <label for="message">Message</label><textarea id="message" name="message" rows="3" placeholder="Tell us what you need..."></textarea>
+          <button class="button button-orange" type="submit">Send an inquiry <span>→</span></button>
+          <p class="form-note">Demo contact form — connect it to an email or booking service before publishing.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">P</span> pedals<span>ko!</span></a>
+      <p>Quality, durability and value for every ride.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Pedals Ko! All rights reserved.</span><span>Ride your way.</span></div>
+  </footer>
+</body>
+</html>
