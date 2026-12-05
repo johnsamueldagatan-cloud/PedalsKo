@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedals Ko!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">P </span>Pedals <span>ko!</span></a>
+        <nav id="mainnav">
+            <a class="nav-button" href="index.html">Home</a>
+            <a class="nav-button" href="about.html">About</a>
+            <a class="nav-button" href="products.html">Products</a>
+            <a class="nav-button" href="#contact">Get in touch</a> 
+        </nav>
+    </header>
+
+  <main>
+   <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE SHOP</p><h2>Products <span>& </span> Parts</h2></div>
+          <p>Practical choices for every kind of cyclist. Explore our range and find what fits your ride.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalogue" id="parts" aria-label="Bicycle parts catalogue">
+      <aside class="filters">
+        <div class="filter-heading">
+          <h2>Browse parts</h2>
+          <button class="clear-filters" type="reset" form="filter-form">Clear</button>
+        </div>
+        <form id="filter-form">
+          <label class="search-label" for="part-search">Search products</label>
+          <input class="search-input" id="part-search" type="search" placeholder="Search by name or code">
+
+          <fieldset>
+            <legend>Component</legend>
+            <label class="check-option"><input type="checkbox" checked> Shifters</label>
+            <label class="check-option"><input type="checkbox"> Rear derailleurs</label>
+            <label class="check-option"><input type="checkbox"> Front derailleurs</label>
+            <label class="check-option"><input type="checkbox"> Brakes</label>
+            <label class="check-option"><input type="checkbox"> Cranksets</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Bike type</legend>
+            <label class="check-option"><input type="checkbox"> Road</label>
+            <label class="check-option"><input type="checkbox"> Mountain</label>
+            <label class="check-option"><input type="checkbox"> Gravel</label>
+          </fieldset>
+
+          <p class="filter-note">Use these filters as a visual reference. Connect them to your product data with JavaScript when you're ready.</p>
+        </form>
+      </aside>
+
+      <div class="product-results">
+        <div class="results-topline">
+          <div>
+            <p class="eyebrow">COMPONENT COLLECTION</p>
+            <h2>Shifters</h2>
+          </div>
+          <p class="result-count">Showing 4 products</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="parts-card">
+            <div class="product-visual">
+              <span class="part-tag">ROAD</span>
+              <div class="part-placeholder shifter-shape" aria-hidden="true"></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">SHIFTER</p>
+              <h3>R-Series Right Shifter</h3>
+              <p class="product-code">Model: ST-R0805-R</p>
+              <a class="text-link" href="#contact">Inquire about this part <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="parts-card">
+            <div class="product-visual">
+              <span class="part-tag">ROAD</span>
+              <div class="part-placeholder shifter-shape" aria-hidden="true"></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">SHIFTER</p>
+              <h3>R-Series Left Shifter</h3>
+              <p class="product-code">Model: ST-R0805-2L</p>
+              <a class="text-link" href="#contact">Inquire about this part <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="parts-card">
+            <div class="product-visual">
+              <span class="part-tag">ROAD</span>
+              <div class="part-placeholder shifter-shape" aria-hidden="true"></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">SHIFTER</p>
+              <h3>R-Series Right Shifter</h3>
+              <p class="product-code">Model: ST-R0803-R</p>
+              <a class="text-link" href="#contact">Inquire about this part <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="parts-card">
+            <div class="product-visual">
+              <span class="part-tag">ROAD</span>
+              <div class="part-placeholder shifter-shape" aria-hidden="true"></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">SHIFTER</p>
+              <h3>R-Series Left Shifter</h3>
+              <p class="product-code">Model: ST-R0803-2L</p>
+              <a class="text-link" href="#contact">Inquire about this part <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="category-section">
+          <div class="category-heading">
+            <h2>Rear derailleur</h2>
+            <a href="#contact">View details <span>↗</span></a>
+          </div>
+          <div class="product-grid compact-grid">
+            <article class="parts-card">
+              <div class="product-visual">
+                <span class="part-tag">ROAD</span>
+                <div class="part-placeholder derailleur-shape" aria-hidden="true"></div>
+              </div>
+              <div class="product-info">
+                <p class="product-category">REAR DERAILLEUR</p>
+                <h3>R-Series Rear Derailleur</h3>
+                <p class="product-code">Model: RD-R0800-M</p>
+                <a class="text-link" href="#contact">Inquire about this part <span>↗</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="category-section">
+          <div class="category-heading">
+            <h2>Front derailleur</h2>
+            <a href="#contact">View details <span>↗</span></a>
+          </div>
+          <div class="product-grid compact-grid">
+            <article class="parts-card">
+              <div class="product-visual">
+                <span class="part-tag">ROAD</span>
+                <div class="part-placeholder derailleur-shape" aria-hidden="true"></div>
+              </div>
+              <div class="product-info">
+                <p class="product-category">FRONT DERAILLEUR</p>
+                <h3>R-Series Front Derailleur</h3>
+                <p class="product-code">Model: FD-R0801-DT</p>
+                <a class="text-link" href="#contact">Inquire about this part <span>↗</span></a>
+              </div>
+            </article>
+            <article class="parts-card">
+              <div class="product-visual">
+                <span class="part-tag">ROAD</span>
+                <div class="part-placeholder derailleur-shape" aria-hidden="true"></div>
+              </div>
+              <div class="product-info">
+                <p class="product-category">FRONT DERAILLEUR</p>
+                <h3>R-Series Front Derailleur</h3>
+                <p class="product-code">Model: FD-R0801-C</p>
+                <a class="text-link" href="#contact">Inquire about this part <span>↗</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow light">LET'S GET YOU ROLLING</p><h2>Have a ride<br>in mind?</h2><p>Ask us about bicycles, parts, rentals or a service appointment. We'd love to help you find the right solution.</p></div>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks for your message! This demo form is not connected yet. Please add your shop email or booking system to receive inquiries.');">
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="interest">What can we help you with?</label>
+          <select id="interest" name="interest"><option>Buying a bicycle</option><option>Bicycle parts</option><option>Repair / maintenance</option><option>Rental</option><option>Other inquiry</option></select>
+          <label for="message">Message</label><textarea id="message" name="message" rows="3" placeholder="Tell us what you need..."></textarea>
+          <button class="button button-orange" type="submit">Send an inquiry <span>→</span></button>
+          <p class="form-note">Demo contact form — connect it to an email or booking service before publishing.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">P</span> pedals<span>ko!</span></a>
+      <p>Quality, durability and value for every ride.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Pedals Ko! All rights reserved.</span><span>Ride your way.</span></div>
+  </footer>
+</body>
+</html>
