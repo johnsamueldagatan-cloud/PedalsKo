@@ -52,7 +52,6 @@ img {
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    border-radius: 10px;
     background: linear-gradient(90deg, rgba(15,28,35,.93) 0%, rgba(15,28,35,.72) 48%, rgba(15,28,35,.2) 100%); 
 }
 
