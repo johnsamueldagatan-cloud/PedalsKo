@@ -110,6 +110,7 @@ img {
     transition: transform .5s;
 }
 
+
 .hero { 
     min-height: 680px; 
     position: relative; 
@@ -323,60 +324,7 @@ h1, h2, h3, p {
   height: 120px;
 }
 
-.shifter-shape::before {
-  content: "";
-  position: absolute;
-  top: 6px;
-  left: 40px;
-  width: 25px;
-  height: 94px;
-  border-radius: 13px 10px 8px 8px;
-  transform: rotate(7deg);
-  background: linear-gradient(90deg, #16191c, #555b60 45%, #171a1d);
-  box-shadow: 8px 8px 0 -5px #92999d;
-}
 
-.shifter-shape::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 48px;
-  width: 13px;
-  height: 28px;
-  border-radius: 8px;
-  transform: rotate(7deg);
-  background: #252a2e;
-}
-
-.derailleur-shape {
-  width: 130px;
-  height: 115px;
-}
-
-.derailleur-shape::before {
-  content: "";
-  position: absolute;
-  top: 22px;
-  left: 24px;
-  width: 78px;
-  height: 48px;
-  border: 10px solid #333a3e;
-  border-right-color: #171c20;
-  border-radius: 45% 35% 50% 35%;
-  transform: rotate(-28deg);
-}
-
-.derailleur-shape::after {
-  content: "";
-  position: absolute;
-  top: 57px;
-  left: 65px;
-  width: 20px;
-  height: 45px;
-  border-radius: 8px;
-  background: #252b2f;
-  transform: rotate(22deg);
-}
 
 .product-info {
   padding: 16px 15px 18px;
@@ -832,6 +780,112 @@ fieldset legend {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
   padding-top: 22px;
+}
+
+.rental-section {
+    background: var(--white);
+    padding: 90px 5%;
+}
+
+.rental-container {
+    width: 100%;
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.rental-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.rental-heading .section-label {
+    color: #8b35ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.rental-heading h2 {
+    color: #192830;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 12px 0;
+}
+
+.rental-heading p {
+    color: #66727b;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.rental-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.rental-card {
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rental-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.10);
+}
+
+.rental-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background: #e5e5e5;
+}
+
+.rental-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.rental-card:hover .rental-image img {
+    transform: scale(1.05);
+}
+
+.rental-info {
+    padding: 24px;
+}
+
+.rental-type {
+    color: #8b35ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.rental-info h3 {
+    color: #192830;
+    font-size: 21px;
+    margin: 12px 0 18px;
+}
+
+.rental-info p {
+    color: #66727b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 7px 0;
+}
+
+.rental-info strong {
+    color: #192830;
+}
+
+.rental-description {
+    margin-top: 15px !important;
 }
 
 .contact-section {
