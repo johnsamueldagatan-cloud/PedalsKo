@@ -41,7 +41,7 @@ img {
 }
 
 .site-header {
-    position: absolute;
+    position: sticky;
     width: 100%;
     z-index: 10;
     top: 0;
